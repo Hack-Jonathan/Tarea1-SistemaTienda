@@ -1,0 +1,2 @@
+admin,123,Administrador del Sistema
+juan,clave456,Juan Perez

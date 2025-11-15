@@ -1,0 +1,17 @@
+Explicación de orden de datos en estructuras:
+
+1. Estructura Vendedor (usuarios.h):
+   - char usuario[30]
+   - char clave[30]
+   - char nombre[100]
+   - Este orden coincide con el formato de 'vendedores.txt': Usuario,clave,Nombre
+
+2. Estructura Producto (productos.h):
+   - char codigo[20]
+   - char nombre[100]
+   - int cantidad
+   - double costo
+   - double precio_venta
+   - Este orden coincide con el formato de 'producto.txt': Codigo_producto,Nombre_producto,cantidad_disponible,costo,precio_venta
+
+El orden se mantiene en las funciones de carga (fscanf) y guardado (fprintf) para asegurar la correcta lectura y escritura de los archivos .txt.
